@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Resume</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4ee;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.resume{
+    width:900px;
+    background:#f4f4ee;
+    display:flex;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.left{
+    width:38%;
+    background:#e8e8df;
+    padding:25px;
+}
+
+.right{
+    width:62%;
+    padding:25px;
+    position:relative;
+}
+
+.header{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:200px;
+    background:#b2b29e;
+    border-bottom-left-radius:60px;
+}
+
+.profile{
+    position:absolute;
+    top:20px;
+    right:40px;
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:8px solid white;
+    overflow:hidden;
+}
+
+.profile img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.name{
+    position:absolute;
+    top:60px;
+    left:60px;
+    color:white;
+    font-size:42px;
+    font-weight:bold;
+    line-height:1.1;
+    letter-spacing:2px;
+}
+
+.content{
+    margin-top:220px;
+}
+
+.section{
+    margin-bottom:30px;
+}
+
+.section h2{
+    font-size:28px;
+    margin-bottom:15px;
+    color:#222;
+    border-bottom:2px solid #999;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+.info{
+    margin-top:10px;
+}
+
+.info p{
+    display:flex;
+    margin-bottom:10px;
+    font-size:16px;
+    line-height:1.5;
+}
+
+.label{
+    width:150px;
+    font-weight:bold;
+}
+
+.value{
+    color:#444;
+}
+
+.right .section h2{
+    font-size:24px;
+}
+
+@media(max-width:768px){
+
+    .resume{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .left,
+    .right{
+        width:100%;
+    }
+
+    .header{
+        position:relative;
+        height:250px;
+    }
+
+    .profile{
+        right:50%;
+        transform:translateX(50%);
+    }
+
+    .name{
+        left:30px;
+        top:50px;
+        font-size:32px;
+    }
+
+    .content{
+        margin-top:30px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="resume">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+
+        <div class="section">
+            <h2>PERSONAL DETAILS</h2>
+
+            <div class="info">
+                <p><span class="label">Date of Birth :</span><span class="value">03-04-2006</span></p>
+                <p><span class="label">Height :</span><span class="value">5.2</span></p>
+                <p><span class="label">Weight :</span><span class="value">57</span></p>
+                <p><span class="label">Religion :</span><span class="value">Hindu </span></p>
+                <p><span class="label">Native Place :</span><span class="value">laxmeswar</span></p>
+                <p><span class="label">District :</span><span class="value">Gadag</span></p>
+                <p><span class="label">Blood Group :</span><span class="value">B+</span></p>
+                <p><span class="label">Address :</span><span class="value">near court</span></p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>HOBBIES</h2>
+
+            <div class="info">
+                <p><span class="label">Hobbies :</span><span class="value">Reading, Singing, Cooking</span></p>
+                <p><span class="label">Interests :</span><span class="value">Traveling, Photography</span></p>
+                <p><span class="label">Favorite Food :</span><span class="value">Indian</span></p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+
+        <div class="header"></div>
+
+        <div class="name">
+            Renuka<br>
+            Budihal
+        </div>
+
+        <div class="profile">
+            <img src="image.jpeg" alt="Profile">
+        </div>
+
+        <div class="content">
+
+            <div class="section">
+                <h2>FAMILY DETAILS</h2>
+
+                <div class="info">
+                    <p><span class="label">Father's Name :</span><span class="value">Prakash B H</span></p>
+                    <p><span class="label">Father's Job :</span><span class="value">Agriculture</span></p>
+                    <p><span class="label">Mobile No :</span><span class="value">9113963478</span></p>
+                    <p><span class="label">Mother's Name :</span><span class="value">Nagaratna</span></p>
+                    <p><span class="label">Mother's Job :</span><span class="value">House Wife</span></p>
+                    <p><span class="label">Siblings :</span><span class="value">None</span></p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>EDUCATION</h2>
+
+                <div class="info">
+                    <p><span class="label">Education :</span><span class="value">Bachelor of Computer science</span></p>
+                    <p><span class="label">Profession :</span><span class="value">Computer science</span></p>
+                    <p><span class="label">College :</span><span class="value">SKSVMACET</span></p>
+                    <p><span class="label">High School :</span><span class= "JSS VIDYAGARI DHARWAD"</span></p>
+                </div>
+            </div>
+
+            <div class="section">
+                
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
